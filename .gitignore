@@ -1,0 +1,6 @@
+# Local tooling / IDE
+.claude/
+
+# Design handoff source files (not part of the deployed app)
+*.zip
+/handoff/
